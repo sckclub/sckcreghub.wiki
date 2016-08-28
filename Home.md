@@ -4,7 +4,7 @@ This application was started in 2014 to fill a gap in event management for sprin
 
 JRaceman is a free system with its own online registration system, but is difficult to deploy the registration system on its targeted linux host.
 
-SCKCREG was developed by Philip Murphy at the Seattle Canoe and Kayak Club (SCKC) to provide an entries system for the club's annual regatta - the Ted Houk memorial regatta held every June at Green Lake, 
+SCKCREG was developed by Philip Murphy at the Seattle Canoe and Kayak Club (SCKC) to provide an entries system for the club's annual regatta - the Ted Houk memorial regatta held every June at Green Lake - that could be deployed on a Windows web server. 
 
 SCKCREG has been used for multiple local, nationals and international regattas since 2014 - see a [list here](http://www.sckclub.org/sckcreg/).
 
